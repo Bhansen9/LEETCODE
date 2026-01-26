@@ -7,4 +7,5 @@ class Solution:
             complement = target - nums[i]
             if complement in hashmap and hashmap[complement] != i:
                 return [i, hashmap[complement]]
-    
+
+
